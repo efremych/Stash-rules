@@ -27,6 +27,7 @@
 +.goodreads.com
 +.habr.com
 +.habrastorage.org
++.hiden.live
 +.host.io
 +.hostup.se
 +.js.zi-scripts.com
