@@ -10,7 +10,7 @@ ipv6: false
 # Оптимизации (экономия батареи, лучше задержки)
 unified-delay: true
 tcp-concurrent: true
-#DNS
+# DNS
 dns:
   enable: true
   # Bootstrap (DoH ниже указаны по IP, поэтому почти не используется)
