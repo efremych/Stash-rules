@@ -1,5 +1,5 @@
 name: Main
-desc: Shared Stash configuration
+desc: Shared Stash Сonfiguration
 # TUN — рекомендуется прописать (даже если включаешь в UI)
 tun:
   enable: true
