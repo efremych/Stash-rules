@@ -65,7 +65,7 @@ proxy-groups:
   - name: Apple_iCloud
     type: select
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple_1.png
-    proxies: [DIRECT, Заблок. сервисы]
+    proxies: [Заблок. сервисы, DIRECT]
   - name: Apple_AI
     type: select
     icon: https://github.com/efremych/mrs-rules/raw/main/icons/apple-ai.png
@@ -217,7 +217,6 @@ rules:
   - RULE-SET,yandex@domain,Yandex
   #DIRECT_CDN
   - DOMAIN-REGEX,^.*smp-device.*\.apple\.com$,Apple_Wallet
-  - DOMAIN,gateway.icloud.com,Заблок. сервисы # Нестабильное прямое подключение
   - DOMAIN-SUFFIX,icloud.com,Apple_iCloud #Akamai
   - RULE-SET,binance@domain,Binance #Amazon
   - OR,((DOMAIN-SUFFIX,gql.twitch.tv),(DOMAIN-SUFFIX,usher.ttvnw.net)),Twitch_HQ # Разблокировка высокого качества на Twitch.tv (может вызвать рекламу)
