@@ -1,4 +1,5 @@
 #SUBSCRIBED https://raw.githubusercontent.com/efremych/mrs-rules/refs/heads/main/config/Stash.yaml
+# Version: 2026-12-19-v2
 # TUN — рекомендуется прописать (даже если включаешь в UI)
 tun:
   enable: true
